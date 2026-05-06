@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pt
+.claude/
+.venv/
+.env
+
+# Local-only (heavy artifacts and notes)
+training/data/processed/
+training/data/checkpoints/
+training/simulation_output/
+paper/

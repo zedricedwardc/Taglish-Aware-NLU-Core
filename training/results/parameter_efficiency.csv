@@ -1,0 +1,5 @@
+PEFT Variant,Baseline,PEFT Trainable,Baseline Trainable,Efficiency Ratio
+mbert_peft,mbert_ft,"3,979,029","179,050,773",45.0×
+mbert_peft,mbert_dapt_tapt,"3,979,029","179,050,773",45.0×
+mbert_peft,xlmr_ft,"3,979,029","279,240,981",70.2×
+mbert_peft,mt5_ft,"3,979,029","470,323,605",118.2×

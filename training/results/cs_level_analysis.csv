@@ -1,0 +1,11 @@
+Variant,CS Level,Mean F1,Std F1
+mbert_dapt_tapt,high,1.0,0.0
+mbert_dapt_tapt,very_high,0.636279183816425,0.046518681956535954
+mbert_ft,high,1.0,0.0
+mbert_ft,very_high,0.5838836205898519,0.01738883925966443
+mbert_peft,high,1.0,0.0
+mbert_peft,very_high,0.6668545863439339,0.05019804080390032
+mt5_ft,high,1.0,0.0
+mt5_ft,very_high,0.26202580550099713,0.018312439038613747
+xlmr_ft,high,1.0,0.0
+xlmr_ft,very_high,0.6741172321107609,0.07202894465503276

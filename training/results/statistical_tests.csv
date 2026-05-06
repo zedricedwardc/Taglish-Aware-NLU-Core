@@ -1,0 +1,4 @@
+Comparison,Δ Intent-F1,W-statistic,p-value,Significant,Adjusted α
+mbert_ft vs mbert_dapt_tapt,0.0524,1.0000,0.0039,Yes,0.0250
+mbert_dapt_tapt vs mbert_peft,0.0306,17.0000,0.3223,No,0.0500
+mbert_ft vs mbert_peft,0.0830,0.0000,0.0020,Yes,0.0167
