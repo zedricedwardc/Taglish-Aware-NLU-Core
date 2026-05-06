@@ -8,5 +8,5 @@ __pycache__/
 # Local-only (heavy artifacts and notes)
 training/data/processed/
 training/data/checkpoints/
-training/simulation_output/
+simulation_output/
 paper/
